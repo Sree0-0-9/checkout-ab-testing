@@ -165,6 +165,10 @@ def render(root):
 
 {v['note']}
 
+## Power BI dashboard
+
+[![Power BI: checkout conversion, support contacts and visitor counts for variants A and B on desktop and mobile](screenshots/Checkout_Experiment.png)](screenshots/Checkout_Experiment.png?raw=true)
+
 ## Explore
 
 ![{TITLES[i]} dashboard](Preview.png)

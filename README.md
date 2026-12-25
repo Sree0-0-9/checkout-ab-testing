@@ -17,6 +17,10 @@ Variant B changed conversion by +2.39 percentage points. The upper confidence li
 
 Intervals use the Newcombe method. The primary population is all assigned visitors, not just those who placed an order.
 
+## Power BI dashboard
+
+[![Power BI: checkout conversion, support contacts and visitor counts for variants A and B on desktop and mobile](screenshots/Checkout_Experiment.png)](screenshots/Checkout_Experiment.png?raw=true)
+
 ## Explore
 
 ![A/B testing and experiment analysis | Online checkout dashboard](Preview.png)
