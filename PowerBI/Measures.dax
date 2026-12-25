@@ -1,0 +1,11 @@
+DEFINE
+    MEASURE 'Study'[Checkout conversion] = DIVIDE(SUM('Study'[orders]), SUM('Study'[visitors]))
+    MEASURE 'Study'[Help contacts %] = DIVIDE(SUM('Study'[contacts]), SUM('Study'[visitors]))
+    MEASURE 'Study'[Assigned visitors] = SUM('Study'[visitors])
+    MEASURE 'Study'[Converted visitors] = SUM('Study'[orders])
+EVALUATE
+SUMMARIZECOLUMNS('Study'[variant], 'Study'[device],
+    "Checkout conversion", [Checkout conversion],
+    "Help contacts %", [Help contacts %],
+    "Assigned visitors", [Assigned visitors],
+    "Converted visitors", [Converted visitors])

@@ -1,0 +1,9 @@
+{
+  "number": "02",
+  "title": "Checkout experiment",
+  "lens": "Digital analytics",
+  "tool": "Statsmodels",
+  "prompt": "Is the shorter form worth rolling out?",
+  "kind": "New study",
+  "author": "Sreenath Suman"
+}
